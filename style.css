@@ -1,0 +1,206 @@
+.homme{
+    
+    
+    background-image: url(../img/img1.jpg)  ;
+    
+     
+    height: 800px;
+      
+     background-size:100% 100%;
+     position:relative;
+}
+.Home{
+     
+   
+    width: 100%;
+    height: 710px;
+     position: absolute;
+}
+.flex a{
+    font-family: lAegreya;
+}
+.farst h1{
+  font-size: 76px;
+  font-weight: 400;
+}
+.farst p{
+  font-size: 22px;
+  font-weight: 400;
+  font-family: Alegreya Sans;
+}
+ 
+.content h1{
+    font-family: lAegreya;
+    font-weight: 400;
+    font-size: 76px;
+    line-height: 91px;
+}
+.content p{
+    font-size: 20px;
+}
+.content button{
+      transition-duration:1s;
+      background-color: #8e7754;
+}
+.content button:hover{
+     color: black !important;
+     background-color: white !important;
+     transition: all 1S;
+    
+}
+ 
+ 
+ 
+.containe{
+    
+    display: flex;
+justify-content: space-around;
+     
+    padding-left: 120px !important;
+}
+.containe img{
+     margin-top: 20%;
+      
+ }
+.text{
+     
+    width: 50%;
+    padding: 10px;
+    margin-top: 130px;
+    padding-left: 20px;
+}
+.col-md-4 img{
+    height: 550px !important;
+}
+.text h2{
+    font-family:Alegreya ;
+    font-size: 32px;
+    font-weight: 400;
+    line-height:44px;
+} 
+.text p{
+    padding-top: 30px;
+    color:rgb(104, 104, 104) ;
+}
+ .icon{
+   
+     display: flex;
+     justify-content:left;
+    
+ }
+ .icon i{
+padding: 13px;
+margin-right: 3%;
+margin-top: 3%;
+ color: #8e7754;
+    font-size: 22px !important;
+ }
+ .icon1{
+    padding: 0 !important;
+    margin-top: 30px;
+ }
+  
+  
+  .text-1xl{
+    color: rgba(0, 0, 0, 0.626);
+  }
+  .flex-1 img{
+    width: 90% !important;
+    color:b;
+  }
+  .flex1{
+    width: 50% !important;
+margin-top: 100px;
+  }
+  .bg{
+    width: 90%;
+ height: 650px;
+  }
+  .bg-transparent{
+    display: flex;
+       justify-content: space-around;
+       padding:40px;
+background-color: #ffffff72;
+  }
+  .text-3xl{
+    font-family:Alegreya ;
+    font-size: 32px;
+  }
+   
+  .Information{
+    display: flex;
+    justify-content: space-between !important;
+       padding: 30px;
+        height: 700px;
+        margin-top: 10%;
+        margin-left: 50px;
+  }
+  .Information p{
+    color: rgb(104, 104, 104);
+  }
+  .row h2{
+    font-family: Alegreya;
+    font-size :32px;
+
+  }
+  .iframe iframe{
+    margin-right: 100px;
+    
+  }
+
+  .icons{
+   padding: 7px;
+     display: flex;
+     justify-content:left;
+    
+ }
+ .icons i{
+     display: flex;
+     justify-content:left;
+    
+    background-color:#8e7754 ;
+padding: 9px;  
+margin-right: 3%;
+ 
+ color: #ffffff;
+    font-size: 22px !important;
+ }
+ .icon2{
+   
+    margin-top: 40px;
+ }
+ .max-w-7xl p{
+    padding-top: px;
+ }
+ .list-disc p{
+    padding-top :10px !important;
+ }
+ .max-w-7xl text-4xl p{
+    color:  rgba(0, 0, 0, 0.4);
+ }
+ .list-disc li{
+     color: rgba(255, 255, 255, 0.400);
+ }
+ .space-y-3 li{
+    color: rgba(255, 255, 255, 0.400);
+ }
+  .space-y-4 li{
+     color: rgba(255, 255, 255, 0.400);
+  }
+  .end{
+    text-align: center;
+    height: 300px;
+    background-color: rgba(0, 0, 0, 0.777);
+  }
+  .end img{
+    padding-top: 5%;
+     margin-left: 37%;
+  }
+  .fgti a i{
+     color: blue;
+    color: rgba(255, 255, 255, 0.56);
+border-radius: 50%;
+    width:3%;
+    height: 40px;
+    font-size: xx-large;
+  }
